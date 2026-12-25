@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "f8af103b4d3c6de31193329d56a324e4916a2dc2",
+    "author": "Daniel S. Katz <d.katz@ieee.org>",
+    "time": "2026-12-25T19:24:56Z",
+    "files": 1,
+    "merge": false,
+    "message": "minor change in paper.bib (#438)"
+  },
+  "repo": "https://github.com/CityRiverSpaces/rcrisp",
+  "pkg": "rcrisp",
+  "time": "2026-12-25T20:09:31Z"
+}
